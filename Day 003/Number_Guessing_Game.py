@@ -2,7 +2,7 @@ secretNum=10
 attemptCounter=0
 
 while True:
-    userNum=int(input("enter your number: "))
+    userNum=int(input("Guest correct number and win: "))
     
     attemptCounter+=1
     
