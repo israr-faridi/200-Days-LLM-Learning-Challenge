@@ -1,0 +1,20 @@
+print("===== USERNAME & TEXT ANALYZER =====")
+username=input("Enter Username: ").strip().lower()
+sentence=input("Enter Sentence: ").strip()
+
+print("\n===== USERNAME ANALYSIS =====")
+print(f"Clean Username: {username}")
+print(f"Username Length:{len(username)}")
+print(f"First Character: {username[0]}")
+print(f"Last Character: {username[-1]}")
+print(f"First 5 Characters: {username[:5]} ")
+
+print("\n===== TEXT ANALYSIS =====")
+
+print(f"Original Sentence: {sentence}")
+updatedSentence=sentence.replace("JavaScript","Python")
+print(f"Updated Sentence: {updatedSentence}")
+print(f"Uppercase Sentence: {updatedSentence.upper()}")
+wordList=updatedSentence.split()
+print(f"Words List: {wordList}")
+print(f"Total Words: {len(wordList)}")
